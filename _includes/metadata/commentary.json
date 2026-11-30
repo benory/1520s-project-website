@@ -2487,8 +2487,8 @@
 	{
 		"Commentary ID": "Wil2033",
 		"Source": "Vatican 571",
-		"RISM link": "https://www.diamm.ac.uk/sources/1486/",
-		"Attribution": "fols. 24v–25r"
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1486/",
+		"Fols./pp./no.": "fols. 24v–25r"
 	},
 	{
 		"Commentary ID": "Wil2033",
@@ -2843,5 +2843,1193 @@
 		"Source": "London 5242 (\"Chansonnier of Françoise de Foix\")",
 		"DIAMM link": "https://www.diamm.ac.uk/sources/1907/",
 		"Fols./pp./no.": "fols. 7v–9r"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Scotto, Di Cipriano Rore i madrigali a cinque voci (1542)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/990055808",
+		"Fols./pp./no.": "no. 1",
+		"Attribution": "Cipriano"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Scotto, Di Cipriano Rore i madrigali a cinque voci (1544)",
+		"RISM link": "https://rism.online/sources/993104410",
+		"Fols./pp./no.": "fol. FF1r",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Gardano, Di Cipriano il primo libro de madregali cromatici a cinque voci (1544)",
+		"RISM link": "https://rism.online/sources/990055809",
+		"Fols./pp./no.": "p. 5",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 1–2",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 1–2",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 1–2",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 1–2",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 1–2",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 1–2",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 1–2",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0101",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 1–2",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Scotto, Di Cipriano Rore i madrigali a cinque voci (1542)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/990055808",
+		"Fols./pp./no.": "no. 2",
+		"Attribution": "Cipriano"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Scotto, Di Cipriano Rore i madrigali a cinque voci (1544)",
+		"RISM link": "https://rism.online/sources/993104410",
+		"Fols./pp./no.": "fol. DD1v–2r",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Gardano, Di Cipriano il primo libro de madregali cromatici a cinque voci (1544)",
+		"RISM link": "https://rism.online/sources/990055809",
+		"Fols./pp./no.": "pp. 1–2",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 3–4",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 3–4",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 3–4",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 2–3",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 3–4",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 3–4",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 3–4",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0102",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 3–4",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Scotto, Di Cipriano Rore i madrigali a cinque voci (1542)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/990055808",
+		"Fols./pp./no.": "no. 3",
+		"Attribution": "Cipriano"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Scotto, Di Cipriano Rore i madrigali a cinque voci (1544)",
+		"RISM link": "https://rism.online/sources/993104410",
+		"Fols./pp./no.": "fol. DD2v–3r",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Gardano, Di Cipriano il primo libro de madregali cromatici a cinque voci (1544)",
+		"RISM link": "https://rism.online/sources/990055809",
+		"Fols./pp./no.": "pp. 3–4",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 5–6",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 5–6",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 5–6",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 3–5",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 5–6",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 5–6",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 5–6",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0103",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 5–6",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Scotto, Di Cipriano Rore i madrigali a cinque voci (1542)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/990055808",
+		"Fols./pp./no.": "no. 4",
+		"Attribution": "Cipriano"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Scotto, Di Cipriano Rore i madrigali a cinque voci (1544)",
+		"RISM link": "https://rism.online/sources/993104410",
+		"Fols./pp./no.": "fol. DD3v–4r",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Gardano, Di Cipriano il primo libro de madregali cromatici a cinque voci (1544)",
+		"RISM link": "https://rism.online/sources/990055809",
+		"Fols./pp./no.": "pp. 17–18",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 17–18",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 17–18",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 17–18",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 14–15",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 17–18",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 17–18",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 17–18",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0104",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 17–18",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0105",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 15–16",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0105",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 15–16",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0105",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 15–16",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0105",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 12–13",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0105",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 15–16",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0105",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 15–16",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0105",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 15–16",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0105",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 15–16",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0106",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 11–12",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0106",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 11–12",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0106",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 11–12",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0106",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 11–12",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0106",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 11–12",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0106",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0106",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 11–12",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0106",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 11–12",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0107",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 7–8",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0107",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 7–8",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0107",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 7–8",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0107",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 7–8",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0107",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 7–8",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0107",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 5–6",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0107",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 7–8",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0107",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 7–8",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0108",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0108",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0108",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0108",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0108",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0108",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 7–8",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0108",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0108",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0109",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0109",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0109",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0109",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0109",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0109",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 10–11",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0109",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0109",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 19–20",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 19–20",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 19–20",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 19–20",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 19–20",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 16–17",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 19–20",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 19–20",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Gardano, Di Cipriano il primo libro de madregali cromatici a cinque voci (1544)",
+		"RISM link": "https://rism.online/sources/990055809",
+		"Fols./pp./no.": "pp. 19–20",
+		"Attribution": "Cipriano"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Scotto, Di Cipriano Rore i madrigali a cinque voci (1544)",
+		"RISM link": "https://rism.online/sources/993104410",
+		"Fols./pp./no.": "fol. FF2v",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Scotto, Di Cipriano Rore i madrigali a cinque voci (1542)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/990055808",
+		"Fols./pp./no.": "no. 10",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0110",
+		"Source": "Paris 851",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/2378/",
+		"Fols./pp./no.": "pp. 145–146",
+		"Attribution": "Cypriano"
+	},
+	{
+		"Commentary ID": "Ror0111",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 21–22",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0111",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 21–22",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0111",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 21–22",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0111",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 21–22",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0111",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 21–22",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0111",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 18–19",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0111",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 21–22",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0111",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 21–22",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0112",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 37–39",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0112",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 37–39",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0112",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 37–39",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0112",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 37–39",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0112",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 37–39",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0112",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 37–39",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0112",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 37–39",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0113",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 33–34",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0113",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 33–34",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0113",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 33–34",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0113",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 33–34",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0113",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 33–34",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0113",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 33–34",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0113",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 33–34",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0114",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 23–24",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0114",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 23–24",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0114",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 23–24",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0114",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 23–24",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0114",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 23–24",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0114",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 20–21",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0114",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 23–24",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0114",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 23–24",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0115",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 27–28",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0115",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 27–28",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0115",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 27–28",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0115",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 27–28",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0115",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 27–28",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0115",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 27–28",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0115",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 27–28",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0116",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 25–26",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0116",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 25–26",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0116",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 25–26",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0116",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 25–26",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0116",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 25–26",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0116",
+		"Source": "Scotto, Li madrigali cromatici a cinque voci, libro primo (1562)",
+		"RISM link": "https://rism.online/sources/990055813",
+		"Fols./pp./no.": "pp. 21–23",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0116",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 25–26",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0116",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 25–26",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0117",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 31–32",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0117",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 31–32",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0117",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 31–32",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0117",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 31–32",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0117",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 31–32",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0117",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 31–32",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0117",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 31–32",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0118",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "p. 35",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0118",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "p. 35",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0118",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "p. 35",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0118",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "p. 35",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0118",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "p. 35",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0118",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "p. 35",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0118",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "p. 35",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0119",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "pp. 36–37",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0119",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "pp. 36–37",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0119",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "pp. 36–37",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0119",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "pp. 36–37",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0119",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "pp. 36–37",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0119",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "pp. 36–37",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0119",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "pp. 36–37",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0120",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1552)",
+		"RISM link": "https://rism.online/sources/990055810",
+		"Fols./pp./no.": "p. 14",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0120",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1563)",
+		"RISM link": "https://rism.online/sources/990055814",
+		"Fols./pp./no.": "p. 14",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0120",
+		"Source": "Gardano, Il primo libro de madrigali cromatici a cinque voci (1576)",
+		"RISM link": "https://rism.online/sources/990055815",
+		"Fols./pp./no.": "p. 14",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0120",
+		"Source": "Gardano, Il primo libro di madrigali cromatici a cinque voci (1593)",
+		"RISM link": "https://rism.online/sources/990055816",
+		"Fols./pp./no.": "p. 14",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0120",
+		"Source": "Rampazetto, Il primo libro di madrigali cromatici a cinque voci (ca. 1563)",
+		"RISM link": "https://rism.online/sources/990055817",
+		"Fols./pp./no.": "p. 14",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0120",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1554)",
+		"RISM link": "https://rism.online/sources/990055811",
+		"Fols./pp./no.": "p. 14",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0120",
+		"Source": "Scotto, ll primo libro de madrigali cromatici a cinque voci (1559)",
+		"RISM link": "https://rism.online/sources/990055812",
+		"Fols./pp./no.": "p. 14",
+		"Attribution": "Cipriano Rore"
 	}
 ]
