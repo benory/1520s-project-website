@@ -359,7 +359,7 @@
           {%- assign counter = 0 -%}   <!-- Initialize a counter -->
 
           {%- for my_page in pages_list -%}
-            {%- if my_page.title -%}
+            {%- if my_page.title and my_page.nav_exclude != true -%}
               <a class="page-link" href="{{ my_page.url | relative_url }}"{% if page.url == my_page.url %} aria-current="page"{% endif %}>{{ my_page.title | escape }}</a>
 
               {%- assign counter = counter | plus: 1 -%}

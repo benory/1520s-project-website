@@ -3,7 +3,7 @@
   {% assign footer_max_width = 760 %}
 {% elsif page.url == '/recently_added/' %}
   {% assign footer_max_width = 740 %}
-{% elsif page.url == '/repertoire/' or page.url == '/Josquin/' or page.url == '/documentation/' %}
+{% elsif page.url == '/repertoire/' or page.url == '/Josquin/' or page.url == '/documentation/' or page.url == '/data-access-and-reuse/' %}
   {% assign footer_max_width = 1000 %}
 {% endif %}
 
@@ -105,6 +105,8 @@
 
     <div class="footer-right">
       <button type="button" id="contact-form-open" class="footer-contact-button" aria-haspopup="dialog" aria-controls="contact-form-modal">Contact</button>
+      <span class="footer-sep">·</span>
+      <a href="{{ '/data-access-and-reuse/' | relative_url }}"{% if page.url == '/data-access-and-reuse/' %} aria-current="page"{% endif %}>Data Access and Reuse</a>
       <span class="footer-sep">·</span>
       <a href="https://github.com/{{ site.github_username }}" target="_blank">
         GitHub
