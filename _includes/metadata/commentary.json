@@ -4031,5 +4031,208 @@
 		"RISM link": "https://rism.online/sources/990055812",
 		"Fols./pp./no.": "p. 14",
 		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Lhe2011",
+		"Source": "Cappella Giulia XII,4",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1498/",
+		"Fols./pp./no.": "fols. 46v–48r",
+		"Attribution": "Io. Lheretier"
+	},
+	{
+		"Commentary ID": "Lhe2011",
+		"Source": "Cappella Sistina 19",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1465/",
+		"Fols./pp./no.": "fols. 132v–134r",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2011",
+		"Source": "Bologna Q20",
+		"Earliest Source": "yes",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1391/",
+		"Fols./pp./no.": "fols. 48v–49r",
+		"Attribution": "Io. Liritier"
+	},
+	{
+		"Commentary ID": "Lhe2011",
+		"Source": "Stuttgart 36",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/2532/",
+		"Fols./pp./no.": "fols. 214v–223r"
+	},
+	{
+		"Commentary ID": "Lhe2011",
+		"Source": "Rome 23-4",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1020/",
+		"Fols./pp./no.": "fols. 9v–10r"
+	},
+	{
+		"Commentary ID": "Lhe2025",
+		"Source": "Piacenza s.s. (5)",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/2394/",
+		"Fols./pp./no.": "fols. 91r–v"
+	},
+	{
+		"Commentary ID": "Lhe2025",
+		"Source": "Rome S1 35-40 (\"Vallicelliana Partbooks\")",
+		"Earliest Source": "yes",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1021/",
+		"Fols./pp./no.": "series 2, no. 21",
+		"Attribution": "Lirithyer"
+	},
+	{
+		"Commentary ID": "Lhe2033",
+		"Source": "Barcelona 681",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1534/",
+		"Fols./pp./no.": "fols. 51v–57r"
+	},
+	{
+		"Commentary ID": "Lhe2033",
+		"Source": "Toledo 23",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1183/",
+		"Fols./pp./no.": "fols. 139v–145r"
+	},
+	{
+		"Commentary ID": "Lhe2033",
+		"Source": "Stuttgart 26",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/2522/",
+		"Fols./pp./no.": "fols. 117v–138r",
+		"Attribution": "Ioan. Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2033",
+		"Source": "Vienna 15500",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/2659/",
+		"Fols./pp./no.": "fols. 1r–14r",
+		"Attribution": "Io. (L)heritier"
+	},
+	{
+		"Commentary ID": "Lhe2033",
+		"Source": "Attaingnant, Liber sextus XIII quinque ultimorum tonorum magnificat (1534)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993104118",
+		"Fols./pp./no.": "fols. 3v–4v",
+		"Attribution": "Io. Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2034",
+		"Source": "Attaingnant, Liber octavus. xx. musicales (1534)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993104099",
+		"Fols./pp./no.": "fol. 4v",
+		"Attribution": "Io. Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2036",
+		"Source": "Attaingnant, Lib. duodecimus. xvii. musicales (1535)",
+		"RISM link": "https://rism.online/sources/993104133",
+		"Fols./pp./no.": "fols. 12v–15r",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2037",
+		"Source": "Herdringen 9821",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/2956/",
+		"Fols./pp./no.": "fols.139r–144r"
+	},
+	{
+		"Commentary ID": "Lhe2037",
+		"Source": "Attaingnant, Liber decimus tertius. xviii. musicales (1535)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993104135",
+		"Fols./pp./no.": "fol. 4v",
+		"Attribution": "Lheritier",
+		"Notes": "prima pars only"
+	},
+	{
+		"Commentary ID": "Lhe2037",
+		"Source": "Buglhat, Liber cantus (vocum quatuor) triginta (1538)",
+		"RISM link": "https://rism.online/sources/993104218",
+		"Fols./pp./no.": "fols.13v–14r",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2037",
+		"Source": "Moderne, Tertius Liber cum quatuor vocibus. Motteti del Fiore (1539)",
+		"RISM link": "https://rism.online/sources/993104231",
+		"Fols./pp./no.": "fols.14r–15r",
+		"Attribution": "Lheretier"
+	},
+	{
+		"Commentary ID": "Lhe2037",
+		"Source": "Petreius, Tomus tertius psalmorum selectorum (1542)",
+		"RISM link": "https://rism.online/sources/993104345",
+		"Fols./pp./no.": "no. 16",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2037",
+		"Source": "Scotto, Moteti de la Fama, libro primo (1555)",
+		"RISM link": "https://rism.online/sources/990037982",
+		"Fols./pp./no.": "pp. 17–18",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2038",
+		"Source": "Padua D27",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1450/",
+		"Fols./pp./no.": "fols. 45v–47r"
+	},
+	{
+		"Commentary ID": "Lhe2038",
+		"Source": "Cappella Giulia XII,4",
+		"Earliest Source": "yes",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1498/",
+		"Fols./pp./no.": "fols. 48v–50r",
+		"Attribution": "Io. Lheretier"
+	},
+	{
+		"Commentary ID": "Lhe2038",
+		"Source": "Rome 23–24",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1020/",
+		"Fols./pp./no.": "fols. 10r–11r"
+	},
+	{
+		"Commentary ID": "Lhe2038",
+		"Source": "Gardano, Motetti del frutto (1539)",
+		"RISM link": "https://rism.online/sources/993104234",
+		"Fols./pp./no.": "p. 36",
+		"Attribution": "Leretier"
+	},
+	{
+		"Commentary ID": "Lhe2038",
+		"Source": "Gardano, Superius excelentiss. autorum (1549)",
+		"RISM link": "https://rism.online/sources/993104571",
+		"Fols./pp./no.": "p. 36",
+		"Attribution": "Leretier"
+	},
+	{
+		"Commentary ID": "Lhe2038",
+		"Source": "Scotto, Excelentis. autorum diverse modulationes (1549)",
+		"RISM link": "https://rism.online/sources/993104572",
+		"Fols./pp./no.": "p. 36",
+		"Attribution": "Leretier"
+	},
+	{
+		"Commentary ID": "Lhe2038",
+		"Source": "Scotto, Moteti de la Fama, libro primo (1555)",
+		"RISM link": "https://rism.online/sources/990037982",
+		"Fols./pp./no.": "pp. 25–26",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2038",
+		"Source": "Scotto, Motetti del frutto (1562)",
+		"RISM link": "https://rism.online/sources/993120302",
+		"Fols./pp./no.": "p. 28",
+		"Attribution": "Leretier"
+	},
+	{
+		"Commentary ID": "Lhe2039",
+		"Source": "Cappella Giulia XII,4",
+		"Earliest Source": "yes",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1498/",
+		"Fols./pp./no.": "fols. 151v–154r",
+		"Attribution": "Lheritier"
 	}
 ]

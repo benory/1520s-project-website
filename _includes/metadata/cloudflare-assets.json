@@ -2062,7 +2062,14 @@
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Ren/Ren1002c-Missa_Benedictus_Dominus_Deus-Credo--Bologna_Q19.krn": "score-assets/Ren1002c.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Ren/Ren2003-Magnificat_octavi_toni--Bologna_Q19.krn": "score-assets/Ren2003.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Ren/Ren2004-Magnificat_quarti_toni.krn": "score-assets/Ren2004.krn",
-    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva3014-Mauditz_soient.krn": "score-assets/Fva3014.krn"
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva3014-Mauditz_soient.krn": "score-assets/Fva3014.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2033-Magnificat_quarti_toni.krn": "score-assets/Lhe2033.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2034-Cum_rides_mihi--Liber_octavus.krn": "score-assets/Lhe2034.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2036-Salve_regina--Liber_duodecimus.krn": "score-assets/Lhe2036.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2037-Benedicat_te_Dominus.krn": "score-assets/Lhe2037.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2038-Ave_virgo_gloriosa.krn": "score-assets/Lhe2038.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2039-Surrexit_pastor_bonus--Cappella_Giulia_XII_4.krn": "score-assets/Lhe2039.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2025-Sub_tuum_presidium.krn": "score-assets/Lhe2025.krn"
   },
   "pdfs": {
     "Any1001a-no_edit.pdf": "pdfs/Any/Any1001a-no_edit.pdf",
@@ -3576,7 +3583,21 @@
     "Ren2004-no_edit.pdf": "pdfs/Ren/Ren2004-no_edit.pdf",
     "Ren2004-edit.pdf": "pdfs/Ren/Ren2004-edit.pdf",
     "Fva3014-no_edit.pdf": "pdfs/Fva/Fva3014-no_edit.pdf",
-    "Fva3014-edit.pdf": "pdfs/Fva/Fva3014-edit.pdf"
+    "Fva3014-edit.pdf": "pdfs/Fva/Fva3014-edit.pdf",
+    "Lhe2033-no_edit.pdf": "pdfs/Lhe/Lhe2033-no_edit.pdf",
+    "Lhe2033-edit.pdf": "pdfs/Lhe/Lhe2033-edit.pdf",
+    "Lhe2034-no_edit.pdf": "pdfs/Lhe/Lhe2034-no_edit.pdf",
+    "Lhe2034-edit.pdf": "pdfs/Lhe/Lhe2034-edit.pdf",
+    "Lhe2036-no_edit.pdf": "pdfs/Lhe/Lhe2036-no_edit.pdf",
+    "Lhe2036-edit.pdf": "pdfs/Lhe/Lhe2036-edit.pdf",
+    "Lhe2037-no_edit.pdf": "pdfs/Lhe/Lhe2037-no_edit.pdf",
+    "Lhe2037-edit.pdf": "pdfs/Lhe/Lhe2037-edit.pdf",
+    "Lhe2038-no_edit.pdf": "pdfs/Lhe/Lhe2038-no_edit.pdf",
+    "Lhe2038-edit.pdf": "pdfs/Lhe/Lhe2038-edit.pdf",
+    "Lhe2039-no_edit.pdf": "pdfs/Lhe/Lhe2039-no_edit.pdf",
+    "Lhe2039-edit.pdf": "pdfs/Lhe/Lhe2039-edit.pdf",
+    "Lhe2025-no_edit.pdf": "pdfs/Lhe/Lhe2025-no_edit.pdf",
+    "Lhe2025-edit.pdf": "pdfs/Lhe/Lhe2025-edit.pdf"
   },
   "blocked": [],
   "generatedPdfs": {

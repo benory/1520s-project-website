@@ -13770,5 +13770,138 @@
       "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Fva3014-prange-duration.svg"
     },
     "timemap": "https://assets.1520s-project.org/1520s/score-assets/Fva3014-timemap.json"
+  },
+  "Lhe2025": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Lhe2025.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Lhe2025.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2025.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2025.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Lhe/Lhe2025-Sub_tuum_presidium.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Lhe2025.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2025-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2025-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2025-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2025-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Lhe2025-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Lhe2025-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Lhe2025-timemap.json"
+  },
+  "Lhe2033": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Lhe2033.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Lhe2033.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2033.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2033.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Lhe/Lhe2033-Magnificat_quarti_toni.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Lhe2033.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2033-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2033-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2033-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2033-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Lhe2033-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Lhe2033-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Lhe2033-timemap.json"
+  },
+  "Lhe2034": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Lhe2034.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Lhe2034.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2034.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2034.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Lhe/Lhe2034-Cum_rides_mihi--Liber_octavus.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Lhe2034.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2034-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2034-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2034-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2034-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Lhe2034-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Lhe2034-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Lhe2034-timemap.json"
+  },
+  "Lhe2036": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Lhe2036.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Lhe2036.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2036.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2036.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Lhe/Lhe2036-Salve_regina--Liber_duodecimus.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Lhe2036.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2036-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2036-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2036-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2036-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Lhe2036-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Lhe2036-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Lhe2036-timemap.json"
+  },
+  "Lhe2037": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Lhe2037.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Lhe2037.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2037.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2037.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Lhe/Lhe2037-Benedicat_te_Dominus.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Lhe2037.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2037-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2037-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2037-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2037-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Lhe2037-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Lhe2037-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Lhe2037-timemap.json"
+  },
+  "Lhe2038": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Lhe2038.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Lhe2038.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2038.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2038.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Lhe/Lhe2038-Ave_virgo_gloriosa.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Lhe2038.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2038-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2038-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2038-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2038-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Lhe2038-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Lhe2038-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Lhe2038-timemap.json"
+  },
+  "Lhe2039": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Lhe2039.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Lhe2039.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2039.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2039.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Lhe/Lhe2039-Surrexit_pastor_bonus--Cappella_Giulia_XII_4.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Lhe2039.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2039-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2039-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2039-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2039-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Lhe2039-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Lhe2039-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Lhe2039-timemap.json"
   }
 }
