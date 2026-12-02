@@ -1887,14 +1887,6 @@
 		"Attribution": "Cyprianus de Rore"
 	},
 	{
-		"Commentary ID": "Gom2018",
-		"Source": "Attaingnant, Lib. duodecimus. xvii. musicales (1535)",
-		"Earliest Source": "yes",
-		"RISM link": "https://rism.online/sources/993104133",
-		"Fols./pp./no.": "fols. 6v–8r",
-		"Attribution": "Gombert"
-	},
-	{
 		"Commentary ID": "Lhe2024",
 		"Source": "Attaingnant, Liber primus quinque et viginti musicales (1534)",
 		"RISM link": "https://rism.online/sources/993104109",
@@ -2334,13 +2326,6 @@
 		"DIAMM link": "https://www.diamm.ac.uk/sources/1897/",
 		"Fols./pp./no.": "fols. 55v–56r",
 		"Attribution": "Jo. Mouton"
-	},
-	{
-		"Commentary ID": "Lhe2026",
-		"Source": "Attaingnant, Lib. nonus. xviii. daviticos musicales psalmos habet (1535)",
-		"RISM link": "https://rism.online/sources/993104124",
-		"Fols./pp./no.": "fols. 15v–16v",
-		"Attribution": "G. le Heurteur"
 	},
 	{
 		"Commentary ID": "Lhe2026",
@@ -4123,13 +4108,6 @@
 		"Attribution": "Io. Lheritier"
 	},
 	{
-		"Commentary ID": "Lhe2036",
-		"Source": "Attaingnant, Lib. duodecimus. xvii. musicales (1535)",
-		"RISM link": "https://rism.online/sources/993104133",
-		"Fols./pp./no.": "fols. 12v–15r",
-		"Attribution": "Lheritier"
-	},
-	{
 		"Commentary ID": "Lhe2037",
 		"Source": "Herdringen 9821",
 		"DIAMM link": "https://www.diamm.ac.uk/sources/2956/",
@@ -4233,6 +4211,51 @@
 		"Earliest Source": "yes",
 		"DIAMM link": "https://www.diamm.ac.uk/sources/1498/",
 		"Fols./pp./no.": "fols. 151v–154r",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Fva2005",
+		"Source": "Attaingnant, Liber undecimus. xxvi. musicales habet modulos (1535)",
+		"RISM link": "https://rism.online/sources/993104131",
+		"Fols./pp./no.": "no. 18",
+		"Attribution": "Fevin"
+	},
+	{
+		"Commentary ID": "Fva2005",
+		"Source": "Petrucci, Motetti de la corona, libro primo (1514)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993109117",
+		"Fols./pp./no.": "no. 15",
+		"Attribution": "Antonius fevin"
+	},
+	{
+		"Commentary ID": "Fva2008",
+		"Source": "Cambridge 1760",
+		"Earliest Source": "yes",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1671/",
+		"Fols./pp./no.": "fols. 46v-47r",
+		"Attribution": "Anth. de Fevin"
+	},
+	{
+		"Commentary ID": "Gom2018",
+		"Source": "Attaingnant, Liber duodecimus. xvii. musicales (1535)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993104133",
+		"Fols./pp./no.": "fols. 6v–8r",
+		"Attribution": "Gombert"
+	},
+	{
+		"Commentary ID": "Lhe2026",
+		"Source": "Attaingnant, Liber nonus. xviii. daviticos musicales psalmos habet (1535)",
+		"RISM link": "https://rism.online/sources/993104124",
+		"Fols./pp./no.": "fols. 15v–16v",
+		"Attribution": "G. le Heurteur"
+	},
+	{
+		"Commentary ID": "Lhe2036",
+		"Source": "Attaingnant, Liber duodecimus. xvii. musicales (1535)",
+		"RISM link": "https://rism.online/sources/993104133",
+		"Fols./pp./no.": "fols. 12v–15r",
 		"Attribution": "Lheritier"
 	}
 ]

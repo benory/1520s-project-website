@@ -2069,7 +2069,9 @@
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2037-Benedicat_te_Dominus.krn": "score-assets/Lhe2037.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2038-Ave_virgo_gloriosa.krn": "score-assets/Lhe2038.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2039-Surrexit_pastor_bonus--Cappella_Giulia_XII_4.krn": "score-assets/Lhe2039.krn",
-    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2025-Sub_tuum_presidium.krn": "score-assets/Lhe2025.krn"
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2025-Sub_tuum_presidium.krn": "score-assets/Lhe2025.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2005-Gaude_Francorum_regia.krn": "score-assets/Fva2005.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2008-Inclita_pura_sanctissima_virgo--Cambridge_1760.krn": "score-assets/Fva2008.krn"
   },
   "pdfs": {
     "Any1001a-no_edit.pdf": "pdfs/Any/Any1001a-no_edit.pdf",
@@ -3597,7 +3599,11 @@
     "Lhe2039-no_edit.pdf": "pdfs/Lhe/Lhe2039-no_edit.pdf",
     "Lhe2039-edit.pdf": "pdfs/Lhe/Lhe2039-edit.pdf",
     "Lhe2025-no_edit.pdf": "pdfs/Lhe/Lhe2025-no_edit.pdf",
-    "Lhe2025-edit.pdf": "pdfs/Lhe/Lhe2025-edit.pdf"
+    "Lhe2025-edit.pdf": "pdfs/Lhe/Lhe2025-edit.pdf",
+    "Fva2005-no_edit.pdf": "pdfs/Fva/Fva2005-no_edit.pdf",
+    "Fva2005-edit.pdf": "pdfs/Fva/Fva2005-edit.pdf",
+    "Fva2008-no_edit.pdf": "pdfs/Fva/Fva2008-no_edit.pdf",
+    "Fva2008-edit.pdf": "pdfs/Fva/Fva2008-edit.pdf"
   },
   "blocked": [],
   "generatedPdfs": {
