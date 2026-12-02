@@ -18,6 +18,7 @@ nav_exclude: true
       <ul>
         <li><a href="#repositories">GitHub repositories</a></li>
         <li><a href="#reuse">Using The 1520s Project Editions</a></li>
+        <li><a href="#commercial-use">Commercial use and AI training</a></li>
       </ul>
     </div>
   </nav>
@@ -79,6 +80,11 @@ git -C 1520s-project-scores pull --ff-only origin main &amp;&amp;
   git -C 1520s-project-scores diff --name-status --find-renames "$scores_before" HEAD -- humdrum/</code></pre>
         <p>In <code>works.json</code>, match records by <code>ID</code>, since filenames may change. The <code>Humdrum URL</code> field links to each score. To download the raw file, replace <code>https://github.com/benory/1520s-project-scores/tree/main/</code> with <code>https://raw.githubusercontent.com/benory/1520s-project-scores/main/</code>.</p>
       </details>
+    </section>
+
+    <h2 id="commercial-use">Commercial use and AI training</h2>
+    <section>
+      <p>The CC BY-NC license does not authorize commercial use, but we welcome inquiries about a paid license for commercial AI training. Please <a href="mailto:the1520sproject@gmail.com">contact us</a> with a description of the material and intended use.</p>
     </section>
   </div>
 </div>
