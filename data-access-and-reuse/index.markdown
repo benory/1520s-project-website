@@ -47,7 +47,7 @@ nav_exclude: true
       <p><strong>How to Cite:</strong></p>
       <div class="reuse-citations">
         <p class="reuse-citation-explanation">The project as a whole:</p>
-        <p class="reuse-citation">Benjamin Ory, ed., <em>The 1520s Project</em>, <a href="https://1520s-project.org/">https://1520s-project.org</a> (accessed [date]).</p>
+        <p class="reuse-citation">Benjamin Ory, ed., The 1520s Project, <a href="https://1520s-project.org/">https://1520s-project.org</a> (accessed [date]).</p>
         <p class="reuse-citation-explanation">An individual work:</p>
         <p class="reuse-citation">Use the citation feature on its work page, which includes the edition credit.</p>
         <p class="reuse-citation">When reusing the Humdrum files directly, also check the <code>!!!YEC:</code> copyright line for additional editor credits.</p>
