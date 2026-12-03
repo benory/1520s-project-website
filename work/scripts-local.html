@@ -205,15 +205,15 @@ function formatCommentaryMovements(value, workinfo) {
 
 function formatCommentaryDetails(entry, workinfo, includeMovements = true) {
 	let details = [];
-	let attribution = String(entry.Attribution || "").trim();
-	if (attribution && !/^anonymous$/i.test(attribution)) {
-		details.push(`attribution: ${attribution}`);
-	}
 	if (includeMovements) {
 		let movements = formatCommentaryMovements(entry.Movements, workinfo);
 		if (movements) details.push(movements);
 	}
-	return details.length ? ` (${escapeCommentaryText(details.join("; "))})` : "";
+	let attribution = String(entry.Attribution || "").trim();
+	if (attribution && !/^anonymous$/i.test(attribution)) {
+		details.push(`attribution: ${attribution}`);
+	}
+	return details.map(detail => ` (${escapeCommentaryText(detail)})`).join("");
 }
 
 function formatCommentaryNotes(entry) {
@@ -598,7 +598,7 @@ function displayWorkInfo(id) {
 		let number = firstSources.length > 1 ? ` ${index + 1}` : "";
 		sourceoutput += `<div class="work-item source-item"><b>${type} source${number}:</b><span class="source-value">${formatCommentarySource(source, diamm, rism, true)}`;
 		if (folios) sourceoutput += `, ${escapeCommentaryText(folios)}`;
-		if (earliest) sourceoutput += formatCommentaryDetails({Attribution: earliest.Attribution}, workinfo, false);
+		if (earliest) sourceoutput += formatCommentaryDetails(earliest, workinfo) + formatCommentaryNotes(earliest);
 		sourceoutput += `</span></div>`;
 	});
 
