@@ -43,24 +43,20 @@ nav_exclude: true
 
     <h2 id="reuse">Using The 1520s Project Editions</h2>
     <section>
-      <p>You can use the scores for noncommercial teaching, research, and apps, including sharing excerpts and adapting the encodings, under the licenses above.</p>
-      <p>When sharing scores or excerpts:</p>
-      <ul>
-        <li><strong>Credit</strong> The 1520s Project.
-          <div class="reuse-citations">
-            <p class="reuse-citation-explanation">For the whole project:</p>
-            <p class="reuse-citation">Benjamin Ory, ed., <em>The 1520s Project</em>, <a href="https://1520s-project.org/">https://1520s-project.org</a>.</p>
-            <p class="reuse-citation-explanation">Or, for an individual work, for example:</p>
-            <p class="reuse-citation">Nicolas Gombert, “Suscipe verbum,” in <em>The 1520s Project</em>, ed. Benjamin Ory, <a href="https://1520s-project.org/work/?id=Gom2003">https://1520s-project.org/work/?id=Gom2003</a>.</p>
-          </div>
-        </li>
-        <li><strong>Name</strong> any editor other than Benjamin Ory credited in the <code>!!!YEC:</code> copyright line near the end of the Humdrum file.</li>
-        <li><strong>Link</strong> to the applicable Creative Commons license.</li>
-        <li><strong>Provide</strong> a link to the relevant work page.</li>
-      </ul>
+      <p>You can use The 1520s Project’s scores for noncommercial teaching, research, books, articles, apps, and more, including sharing excerpts and adapting the encodings, under the score licenses listed above.</p>
+      <p><strong>How to Cite:</strong></p>
+      <div class="reuse-citations">
+        <p class="reuse-citation-explanation">The project as a whole:</p>
+        <p class="reuse-citation">Benjamin Ory, ed., <em>The 1520s Project</em>, <a href="https://1520s-project.org/">https://1520s-project.org</a> (accessed [date]).</p>
+        <p class="reuse-citation-explanation">An individual work:</p>
+        <p class="reuse-citation">Use the citation feature on its work page, which includes the edition credit.</p>
+        <p class="reuse-citation">When reusing the Humdrum files directly, also check the <code>!!!YEC:</code> copyright line for additional editor credits.</p>
+      </div>
+      <p>When redistributing scores or data, preserve their credits and license notices and include a link to the applicable license. This information may appear separately from the citation—for example, in an app’s credits or a dataset’s README.</p>
       <p>Some scores were contributed by other scholars or draw on published editions. Check each score’s credits and license; additional permission from the contributor, editor, or publisher may be needed.</p>
-      <h3 id="updates">Updating your scores</h3>
-      <p>We continually correct and improve the scores. If you download them for your own use or for an app, we ask you to check the repository regularly and update your copies when corrections are available. Update any examples, search results, or statistics affected by those corrections, too. If you maintain an app, check for updates before releasing a new version.</p>
+      <h3 id="updates">Updating Scores</h3>
+      <p>We regularly correct and improve The 1520s Project’s scores. If you download, host, or share copies of the scores, please check the repository and update your copies, along with dependent examples, search results, statistics, and so on.</p>
+      <p>If you maintain an app, check for updates before releasing a new version. Follow the instructions below:</p>
       <details>
         <summary>Instructions for apps and automated tools</summary>
         <p>Build a recurring update check into your app’s maintenance process, and run it before each release. Use the <code>main</code> branch of <a href="https://github.com/benory/1520s-project-scores">the score repository</a>. Keep this source copy unmodified and store your own edits separately.</p>
@@ -84,7 +80,7 @@ git -C 1520s-project-scores pull --ff-only origin main &amp;&amp;
 
     <h2 id="commercial-use">Commercial use and AI training</h2>
     <section>
-      <p>The CC BY-NC license does not authorize commercial use, but we welcome inquiries about a paid license for commercial AI training. Please <a href="mailto:the1520sproject@gmail.com">contact us</a> with a description of the material and intended use.</p>
+      <p>Although the CC BY-NC license does not authorize commercial use, we welcome inquiries about paid licenses for commercial AI training. Please <a href="mailto:the1520sproject@gmail.com">contact us</a> with a description of the material and intended use.</p>
     </section>
   </div>
 </div>
