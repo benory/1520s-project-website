@@ -973,7 +973,7 @@
 	{
 		"Commentary ID": "Gom2028",
 		"Source": "Scotto, Nicolai Gomberti ... quinque vocum motetta vulgo nominatur (1541)",
-		"RISM link": "https://rism.online/sources/98854078",
+		"RISM link": "https://rism.online/sources/993104315",
 		"Fols./pp./no.": "fol. A4v",
 		"Attribution": "Gomberth"
 	},
@@ -4224,7 +4224,7 @@
 		"Commentary ID": "Fva2005",
 		"Source": "Petrucci, Motetti de la corona, libro primo (1514)",
 		"Earliest Source": "yes",
-		"RISM link": "https://rism.online/sources/993109117",
+		"RISM link": "https://rism.online/sources/993103869",
 		"Fols./pp./no.": "no. 15",
 		"Attribution": "Antonius fevin"
 	},
@@ -4257,5 +4257,43 @@
 		"RISM link": "https://rism.online/sources/993104133",
 		"Fols./pp./no.": "fols. 12v–15r",
 		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Fva2003",
+		"Source": "Padua A17",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1449/",
+		"Fols./pp./no.": "fols. 170v–171v",
+		"Movements": "prima pars only"
+	},
+	{
+		"Commentary ID": "Fva2003",
+		"Source": "Petrucci, Motetti de la corona, libro primo (1514)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993103869",
+		"Fols./pp./no.": "no. 24",
+		"Attribution": "Ant. fevin",
+		"Movements": "prima pars only"
+	},
+	{
+		"Commentary ID": "Fva2003",
+		"Source": "Rhau, Symphoniae iucundae atque adeo breves quatour vocum (1538)",
+		"RISM link": "https://rism.online/sources/993104224",
+		"Fols./pp./no.": "no. 26",
+		"Attribution": "Antonius fevinus"
+	},
+	{
+		"Commentary ID": "Ror0259",
+		"Source": "Munich 16",
+		"Earliest Source": "yes",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/2191/",
+		"Fols./pp./no.": "fols. 87v–93r",
+		"Attribution": "Cipriano Rore"
+	},
+	{
+		"Commentary ID": "Ror0259",
+		"Source": "Paris 851",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/2378/",
+		"Fols./pp./no.": "pp. 58–59",
+		"Attribution": "Cypriano Rore"
 	}
 ]

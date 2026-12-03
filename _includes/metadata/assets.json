@@ -13941,5 +13941,43 @@
       "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Fva2008-prange-duration.svg"
     },
     "timemap": "https://assets.1520s-project.org/1520s/score-assets/Fva2008-timemap.json"
+  },
+  "Fva2003": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Fva2003.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Fva2003.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Fva2003.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Fva2003.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Fva/Fva2003-Dilectus_Deo_et_hominibus.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Fva2003.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Fva/Fva2003-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Fva/Fva2003-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Fva2003-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Fva2003-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Fva2003-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Fva2003-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Fva2003-timemap.json"
+  },
+  "Ror0259": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Ror0259.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Ror0259.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Ror0259.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Ror0259.mid",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Ror0259.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Ror/Ror0259-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Ror/Ror0259-edit.pdf",
+      "Sibelius": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Ror/Ror0259-Dispeream_nisi_sit_dea_vera.sib"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Ror0259-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Ror0259-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Ror0259-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Ror0259-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Ror0259-timemap.json"
   }
 }

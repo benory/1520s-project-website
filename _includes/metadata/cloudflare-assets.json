@@ -2071,7 +2071,9 @@
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2039-Surrexit_pastor_bonus--Cappella_Giulia_XII_4.krn": "score-assets/Lhe2039.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2025-Sub_tuum_presidium.krn": "score-assets/Lhe2025.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2005-Gaude_Francorum_regia.krn": "score-assets/Fva2005.krn",
-    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2008-Inclita_pura_sanctissima_virgo--Cambridge_1760.krn": "score-assets/Fva2008.krn"
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2008-Inclita_pura_sanctissima_virgo--Cambridge_1760.krn": "score-assets/Fva2008.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2003-Dilectus_Deo_et_hominibus.krn": "score-assets/Fva2003.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Ror/Ror0259-Dispeream_nisi_sit_dea_vera.krn": "score-assets/Ror0259.krn"
   },
   "pdfs": {
     "Any1001a-no_edit.pdf": "pdfs/Any/Any1001a-no_edit.pdf",
@@ -3603,7 +3605,11 @@
     "Fva2005-no_edit.pdf": "pdfs/Fva/Fva2005-no_edit.pdf",
     "Fva2005-edit.pdf": "pdfs/Fva/Fva2005-edit.pdf",
     "Fva2008-no_edit.pdf": "pdfs/Fva/Fva2008-no_edit.pdf",
-    "Fva2008-edit.pdf": "pdfs/Fva/Fva2008-edit.pdf"
+    "Fva2008-edit.pdf": "pdfs/Fva/Fva2008-edit.pdf",
+    "Fva2003-no_edit.pdf": "pdfs/Fva/Fva2003-no_edit.pdf",
+    "Fva2003-edit.pdf": "pdfs/Fva/Fva2003-edit.pdf",
+    "Ror0259-no_edit.pdf": "pdfs/Ror/Ror0259-no_edit.pdf",
+    "Ror0259-edit.pdf": "pdfs/Ror/Ror0259-edit.pdf"
   },
   "blocked": [],
   "generatedPdfs": {
