@@ -9,13 +9,14 @@ const WORK_TEXT_INDEX = {% include metadata/texts.json %};
 
 async function displayWorkText(id, container) {
 	try {
-		const path = Object.hasOwn(WORK_TEXT_INDEX, id) ? WORK_TEXT_INDEX[id] : null;
+		const importedText = crossProjectText(id);
+		const path = importedText ? importedText.path : (Object.hasOwn(WORK_TEXT_INDEX, id) ? WORK_TEXT_INDEX[id] : null);
 		if (!path) return;
 		if (typeof path !== "string" || !path.startsWith("texts/") ||
 			!path.endsWith(".txt") || path.split("/").includes("..")) {
 			throw new Error(`Invalid text path for ${id}`);
 		}
-		const response = await fetch(WORK_TEXT_BASE_URL + path.split("/").map(encodeURIComponent).join("/"));
+		const response = await fetch((importedText?.base || WORK_TEXT_BASE_URL) + path.split("/").map(encodeURIComponent).join("/"));
 		if (!response.ok) throw new Error(`Work text: HTTP ${response.status}`);
 		const text = (await response.text()).replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n").replace(/\n+$/, "");
 		if (!text.trim() || !container.isConnected) return;
@@ -69,6 +70,7 @@ async function displayWork(id) {
 	if (!id) {
 		id = "Jac2001";
 	}
+	if (crossProjectRedirect(id)) return;
 	DATA1520.workid = id;
 
 	if (typeof id !== "string") {

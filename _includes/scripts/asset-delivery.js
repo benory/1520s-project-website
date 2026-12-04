@@ -7,6 +7,10 @@ function createAssetDelivery(base, index, servers) {
   }
   function candidates(source) {
     if (!source || source === '#unavailable-score') return [];
+    if (typeof crossProjectCandidates === 'function') {
+      const imported = crossProjectCandidates(source);
+      if (imported !== null) return imported;
+    }
     source = source.replace(/^https:\/\/github\.com\/([^/]+\/[^/]+)\/(?:tree|blob)\//, 'https://raw.githubusercontent.com/$1/');
     let key = index.sources[source];
     if (source.startsWith(base)) key = source.slice(base.length);

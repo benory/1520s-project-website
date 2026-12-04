@@ -84,6 +84,7 @@ def first_available(urls):
 
 def build(ids=None):
     works = json.loads((ROOT / 'works.json').read_text())
+    works = [row for row in works if row.get('Source project', '1520s') == '1520s']
     base, routing_index = routing()
     asset_base = base + "score-assets"
     index = {}

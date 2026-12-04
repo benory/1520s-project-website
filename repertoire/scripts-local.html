@@ -293,7 +293,7 @@ function getScoreURL(entry) {
 	let ID = "";
 	if (typeof entry["ID"] !== "undefined") {
 		ID = entry["ID"];
-		let url = `"/work?id=${ID}"`;
+		let url = JSON.stringify(crossProjectWorkUrl(ID));
 		return url;
 	}
 	return "";

@@ -10856,7 +10856,7 @@
       "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Vin1001a.musicxml",
       "PDF": "https://assets.1520s-project.org/1520s/pdfs/Vin/Vin1001a-no_edit.pdf",
       "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Vin/Vin1001a-edit.pdf",
-      "Sibelius": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Vin/Vin1001b-Missa_Stabat_mater-Gloria.sib"
+      "Sibelius": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Vin/Vin1001a-Missa_Stabat_mater-Kyrie.sib"
     },
     "plots": {
       "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Vin1001a-activity-merged-notitle.png",
@@ -10875,7 +10875,7 @@
       "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Vin1001b.musicxml",
       "PDF": "https://assets.1520s-project.org/1520s/pdfs/Vin/Vin1001b-no_edit.pdf",
       "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Vin/Vin1001b-edit.pdf",
-      "Sibelius": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Vin/Vin1001a-Missa_Stabat_mater-Kyrie.sib"
+      "Sibelius": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Vin/Vin1001b-Missa_Stabat_mater-Gloria.sib"
     },
     "plots": {
       "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Vin1001b-activity-merged-notitle.png",
@@ -13664,6 +13664,7 @@
       "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Fva3015.krn",
       "MEI": "https://assets.1520s-project.org/1520s/score-assets/Fva3015.mei",
       "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Fva3015.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Fva/Fva3015-Naymes_james_une_villaine.mscz",
       "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Fva3015.musicxml",
       "PDF": "https://assets.1520s-project.org/1520s/pdfs/Fva/Fva3015-no_edit.pdf",
       "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Fva/Fva3015-edit.pdf"

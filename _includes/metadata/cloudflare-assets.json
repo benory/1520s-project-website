@@ -571,7 +571,7 @@
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Ver/Ver3031-O_dolce_nocte.krn": "score-assets/Ver3031.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Ver/Ver3032-Non_po_far_morte.krn": "score-assets/Ver3032.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Ver/Ver3033-Liete_madonna.krn": "score-assets/Ver3033.krn",
-    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Vin/Vin1001a-Missa_Stabat_mater-Kyrie.krn": "score-assets/Vin1001b.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Vin/Vin1001a-Missa_Stabat_mater-Kyrie.krn": "score-assets/Vin1001a.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Vin/Vin1001b-Missa_Stabat_mater-Gloria.krn": "score-assets/Vin1001b.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Vin/Vin1001c-Missa_Stabat_mater-Credo.krn": "score-assets/Vin1001c.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Vin/Vin1001d-Missa_Stabat_mater-Sanctus.krn": "score-assets/Vin1001d.krn",
@@ -2075,7 +2075,8 @@
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2003-Dilectus_Deo_et_hominibus.krn": "score-assets/Fva2003.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Ror/Ror0259-Dispeream_nisi_sit_dea_vera.krn": "score-assets/Ror0259.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2002-Benedictus_Dominus_Deus_meus.krn": "score-assets/Fva2002.krn",
-    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Gsc/Gsc2011-Spiritus_ubi_vult_spirat--Liber_secundus.krn": "score-assets/Gsc2011.krn"
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Gsc/Gsc2011-Spiritus_ubi_vult_spirat--Liber_secundus.krn": "score-assets/Gsc2011.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva3015-Naymes_james_une_villaine.krn": "score-assets/Fva3015.krn"
   },
   "pdfs": {
     "Any1001a-no_edit.pdf": "pdfs/Any/Any1001a-no_edit.pdf",

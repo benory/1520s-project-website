@@ -1,4 +1,7 @@
 <script>
+{% include scripts/cross-project.js %}
+const CROSS_PROJECT = {% include metadata/cross-project.json %};
+
 
 let COMPOSERS             = {% include metadata/composers.json %}
 let COMPOSER2ID           = {};

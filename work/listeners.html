@@ -3,10 +3,13 @@
 
 <script>
 {% include scripts/asset-delivery.js %}
+{% include scripts/cross-project.js %}
+const CROSS_PROJECT = {% include metadata/cross-project.json %};
 const ASSET_DELIVERY = createAssetDelivery(
   {{ site.asset_base_url | jsonify }},
   {% include metadata/cloudflare-assets.json %},
   []);
+Object.assign(ASSET_DELIVERY.index.pdfs, crossProjectPdfIndex());
 
 {% include scripts/getCgiParameters.js %}
 {% include_relative notation-highlighting.js %}
@@ -25,6 +28,7 @@ DATA1520.metadata.composers       = {% include metadata/composers.json %};
 DATA1520.metadata.modern_editions = {% include metadata/modern_editions.json %};
 DATA1520.metadata.commentary      = {% include metadata/commentary.json %};
 DATA1520.assets                   = {% include metadata/assets.json %};
+Object.assign(DATA1520.assets, crossProjectAvailability());
 DATA1520.lookup                   = {};
 DATA1520.filter                   = "";
 DATA1520.timemap                  = [];  // Mapping between notes in SVG and timeline for audio
