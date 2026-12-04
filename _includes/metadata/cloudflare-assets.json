@@ -2073,7 +2073,9 @@
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2005-Gaude_Francorum_regia.krn": "score-assets/Fva2005.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2008-Inclita_pura_sanctissima_virgo--Cambridge_1760.krn": "score-assets/Fva2008.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2003-Dilectus_Deo_et_hominibus.krn": "score-assets/Fva2003.krn",
-    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Ror/Ror0259-Dispeream_nisi_sit_dea_vera.krn": "score-assets/Ror0259.krn"
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Ror/Ror0259-Dispeream_nisi_sit_dea_vera.krn": "score-assets/Ror0259.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva2002-Benedictus_Dominus_Deus_meus.krn": "score-assets/Fva2002.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Gsc/Gsc2011-Spiritus_ubi_vult_spirat--Liber_secundus.krn": "score-assets/Gsc2011.krn"
   },
   "pdfs": {
     "Any1001a-no_edit.pdf": "pdfs/Any/Any1001a-no_edit.pdf",
@@ -3609,7 +3611,11 @@
     "Fva2003-no_edit.pdf": "pdfs/Fva/Fva2003-no_edit.pdf",
     "Fva2003-edit.pdf": "pdfs/Fva/Fva2003-edit.pdf",
     "Ror0259-no_edit.pdf": "pdfs/Ror/Ror0259-no_edit.pdf",
-    "Ror0259-edit.pdf": "pdfs/Ror/Ror0259-edit.pdf"
+    "Ror0259-edit.pdf": "pdfs/Ror/Ror0259-edit.pdf",
+    "Fva2002-no_edit.pdf": "pdfs/Fva/Fva2002-no_edit.pdf",
+    "Fva2002-edit.pdf": "pdfs/Fva/Fva2002-edit.pdf",
+    "Gsc2011-no_edit.pdf": "pdfs/Gsc/Gsc2011-no_edit.pdf",
+    "Gsc2011-edit.pdf": "pdfs/Gsc/Gsc2011-edit.pdf"
   },
   "blocked": [],
   "generatedPdfs": {

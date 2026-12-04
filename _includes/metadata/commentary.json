@@ -4225,7 +4225,7 @@
 		"Source": "Petrucci, Motetti de la corona, libro primo (1514)",
 		"Earliest Source": "yes",
 		"RISM link": "https://rism.online/sources/993103869",
-		"Fols./pp./no.": "no. 15",
+		"Fols./pp./no.": "[no. 15]",
 		"Attribution": "Antonius fevin"
 	},
 	{
@@ -4270,7 +4270,7 @@
 		"Source": "Petrucci, Motetti de la corona, libro primo (1514)",
 		"Earliest Source": "yes",
 		"RISM link": "https://rism.online/sources/993103869",
-		"Fols./pp./no.": "no. 24",
+		"Fols./pp./no.": "[no. 24]",
 		"Attribution": "Ant. fevin",
 		"Movements": "prima pars only"
 	},
@@ -4295,5 +4295,54 @@
 		"DIAMM link": "https://www.diamm.ac.uk/sources/2378/",
 		"Fols./pp./no.": "pp. 58–59",
 		"Attribution": "Cypriano Rore"
+	},
+	{
+		"Commentary ID": "Fva2002",
+		"Source": "Vatican 26",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1469/",
+		"Fols./pp./no.": "fols. 152v–154r",
+		"Attribution": "A. de Fevin"
+	},
+	{
+		"Commentary ID": "Fva2002",
+		"Source": "Budapest 23",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1654/",
+		"Fols./pp./no.": "fol. 10v",
+		"Attribution": "Ioan. de Medicis Cardinalis"
+	},
+	{
+		"Commentary ID": "Fva2002",
+		"Source": "Greifswald 640",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1143/",
+		"Fols./pp./no.": "fols. 22r–v",
+		"Attribution": "Leo X Papa M"
+	},
+	{
+		"Commentary ID": "Fva2002",
+		"Source": "Leiden 1442",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1862/",
+		"Fols./pp./no.": "fols. 74v–76r"
+	},
+	{
+		"Commentary ID": "Fva2002",
+		"Source": "Bologna Q27 II°",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1394/",
+		"Fols./pp./no.": "fols. 8r–9v"
+	},
+	{
+		"Commentary ID": "Fva2002",
+		"Source": "Petrucci, Motetti de la corona, libro primo (1514)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993103869",
+		"Fols./pp./no.": "[no. 10]",
+		"Attribution": "Ant Févin"
+	},
+	{
+		"Commentary ID": "Gsc2011",
+		"Source": "Attaingnant, Liber secundus quatuor et viginti musicales quatyuor vocum (1534)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993104111",
+		"Fols./pp./no.": "fol. 14v",
+		"Attribution": "Gascongne"
 	}
 ]
