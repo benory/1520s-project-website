@@ -6,3 +6,7 @@ vendor
 .DS_Store
 Gemfile.lock
 cloudflare/wrangler.toml
+
+# Python caches
+__pycache__/
+*.pyc
