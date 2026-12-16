@@ -2078,7 +2078,8 @@
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Gsc/Gsc2011-Spiritus_ubi_vult_spirat--Liber_secundus.krn": "score-assets/Gsc2011.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fva/Fva3015-Naymes_james_une_villaine.krn": "score-assets/Fva3015.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2040-Salve_mater_salvatoris.krn": "score-assets/Lhe2040.krn",
-    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2041-Senex_puerum_portabat.krn": "score-assets/Lhe2041.krn"
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2041-Senex_puerum_portabat.krn": "score-assets/Lhe2041.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2042-Si_bona_suscepimus.krn": "score-assets/Lhe2042.krn"
   },
   "pdfs": {
     "Any1001a-no_edit.pdf": "pdfs/Any/Any1001a-no_edit.pdf",
@@ -3622,7 +3623,9 @@
     "Lhe2040-no_edit.pdf": "pdfs/Lhe/Lhe2040-no_edit.pdf",
     "Lhe2040-edit.pdf": "pdfs/Lhe/Lhe2040-edit.pdf",
     "Lhe2041-no_edit.pdf": "pdfs/Lhe/Lhe2041-no_edit.pdf",
-    "Lhe2041-edit.pdf": "pdfs/Lhe/Lhe2041-edit.pdf"
+    "Lhe2041-edit.pdf": "pdfs/Lhe/Lhe2041-edit.pdf",
+    "Lhe2042-no_edit.pdf": "pdfs/Lhe/Lhe2042-no_edit.pdf",
+    "Lhe2042-edit.pdf": "pdfs/Lhe/Lhe2042-edit.pdf"
   },
   "blocked": [],
   "generatedPdfs": {
