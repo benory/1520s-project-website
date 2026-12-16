@@ -4083,13 +4083,6 @@
 	},
 	{
 		"Commentary ID": "Lhe2037",
-		"Source": "Buglhat, Liber cantus (vocum quatuor) triginta (1538)",
-		"RISM link": "https://rism.online/sources/993104218",
-		"Fols./pp./no.": "fols.13v–14r",
-		"Attribution": "Lheritier"
-	},
-	{
-		"Commentary ID": "Lhe2037",
 		"Source": "Moderne, Tertius Liber cum quatuor vocibus. Motteti del Fiore (1539)",
 		"RISM link": "https://rism.online/sources/993104231",
 		"Fols./pp./no.": "fols.14r–15r",
@@ -4303,5 +4296,103 @@
 		"RISM link": "https://rism.online/sources/993104111",
 		"Fols./pp./no.": "fol. 14v",
 		"Attribution": "Gascongne"
+	},
+	{
+		"Commentary ID": "Lhe2037",
+		"Source": "Buglhat, de Campis, and Hucher, Liber cantus triginta novem motetos habet (1538)",
+		"RISM link": "https://rism.online/sources/993104218",
+		"Fols./pp./no.": "fols.13v–14r",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2040",
+		"Source": "Buglhat, de Campis, and Hucher, Liber cantus triginta novem motetos habet (1538)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993104218",
+		"Fols./pp./no.": "fols. 29v–30r",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2040",
+		"Source": "Scotto, Moteti de la Fama, libro primo (1555)",
+		"RISM link": "https://rism.online/sources/990037982",
+		"Fols./pp./no.": "pp. 23–24",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2041",
+		"Source": "Bergamo 1209D",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1559/",
+		"Fols./pp./no.": "fols. 14v–15r"
+	},
+	{
+		"Commentary ID": "Lhe2041",
+		"Source": "Regensburg 857–860",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/2409/",
+		"Fols./pp./no.": "no. 6",
+		"Attribution": "Lerithier, Lheritier, Lehritier"
+	},
+	{
+		"Commentary ID": "Lhe2041",
+		"Source": "Regensburg 940–941",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/3648/",
+		"Fols./pp./no.": "pp. 267–270",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2041",
+		"Source": "Leipzig 51",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1864/",
+		"Fols./pp./no.": "fols. 104v–106r"
+	},
+	{
+		"Commentary ID": "Lhe2041",
+		"Source": "Buglhat, de Campis, and Hucher, Liber cantus triginta novem motetos habet (1538)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993104218",
+		"Fols./pp./no.": "fols. 26v–27r",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2041",
+		"Source": "Petreius, Selectissimarum mutetarum (1540)",
+		"RISM link": "https://rism.online/sources/993104290",
+		"Fols./pp./no.": "no. 10",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2041",
+		"Source": "Scotto, Moteti de la Fama, libro primo (1555)",
+		"RISM link": "https://rism.online/sources/990037982",
+		"Fols./pp./no.": "pp. 21–22",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2042",
+		"Source": "Rome 23–4",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1020/#/",
+		"Fols./pp./no.": "fols. 7v–8r"
+	},
+	{
+		"Commentary ID": "Lhe2042",
+		"Source": "Buglhat, de Campis, and Hucher, Liber cantus triginta novem motetos habet (1538)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993104218",
+		"Fols./pp./no.": "fols. 4v–5r",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2042",
+		"Source": "Scotto, Moteti de la Fama, libro primo (1555)",
+		"RISM link": "https://rism.online/sources/990037982",
+		"Fols./pp./no.": "pp. 25–26",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2043",
+		"Source": "Moderne, Quartus liber mottetorum ad quinque et sex voces (1539)",
+		"RISM link": "https://rism.online/sources/993104256",
+		"Fols./pp./no.": "fol. 37 [S]; fol. 35 [A]; fol. 44 [TI]; fol. 45 [TII]; fol. 37 [B]",
+		"Attribution": "Lheritier"
 	}
 ]

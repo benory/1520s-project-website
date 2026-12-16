@@ -14018,5 +14018,43 @@
       "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Gsc2011-prange-duration.svg"
     },
     "timemap": "https://assets.1520s-project.org/1520s/score-assets/Gsc2011-timemap.json"
+  },
+  "Lhe2040": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Lhe2040.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Lhe2040.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2040.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2040.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Lhe/Lhe2040-Salve_mater_salvatoris.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Lhe2040.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2040-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2040-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2040-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2040-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Lhe2040-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Lhe2040-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Lhe2040-timemap.json"
+  },
+  "Lhe2041": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Lhe2041.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Lhe2041.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2041.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Lhe2041.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Lhe/Lhe2041-Senex_puerum_portabat.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Lhe2041.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2041-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Lhe/Lhe2041-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2041-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Lhe2041-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Lhe2041-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Lhe2041-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Lhe2041-timemap.json"
   }
 }
