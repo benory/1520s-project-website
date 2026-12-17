@@ -2089,7 +2089,8 @@
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003e-Missa-La_Sol_Mi_Fa_Re-Agnus--Munich_7.krn": "score-assets/Fvr1003e.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003d-Missa-La_sol_mi_fa_re-Sanctus--Munich_7.krn": "score-assets/Fvr1003d.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003e-Missa-La_sol_mi_fa_re-Agnus--Munich_7.krn": "score-assets/Fvr1003e.krn",
-    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Gsc/Gsc2012-Magnificat_septimi_toni.krn": "score-assets/Gsc2012.krn"
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Gsc/Gsc2012-Magnificat_septimi_toni.krn": "score-assets/Gsc2012.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2045-Ave_virgo_gloriosa.krn": "score-assets/Lhe2045.krn"
   },
   "pdfs": {
     "Any1001a-no_edit.pdf": "pdfs/Any/Any1001a-no_edit.pdf",
@@ -3651,7 +3652,9 @@
     "Fvr1003e-no_edit.pdf": "pdfs/Fvr/Fvr1003e-no_edit.pdf",
     "Fvr1003e-edit.pdf": "pdfs/Fvr/Fvr1003e-edit.pdf",
     "Gsc2012-no_edit.pdf": "pdfs/Gsc/Gsc2012-no_edit.pdf",
-    "Gsc2012-edit.pdf": "pdfs/Gsc/Gsc2012-edit.pdf"
+    "Gsc2012-edit.pdf": "pdfs/Gsc/Gsc2012-edit.pdf",
+    "Lhe2045-no_edit.pdf": "pdfs/Lhe/Lhe2045-no_edit.pdf",
+    "Lhe2045-edit.pdf": "pdfs/Lhe/Lhe2045-edit.pdf"
   },
   "blocked": [],
   "generatedPdfs": {

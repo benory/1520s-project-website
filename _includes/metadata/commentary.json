@@ -4441,5 +4441,40 @@
 		"DIAMM link": "https://www.diamm.ac.uk/sources/1862",
 		"Fols./pp./no.": "fols. 232v–237r",
 		"Attribution": "Gascongne"
+	},
+	{
+		"Commentary ID": "Lhe2045",
+		"Source": "Gardano, Il primo libro di madrigali d'Archadelt (1542)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993104336",
+		"Fols./pp./no.": "pp. 24–25",
+		"Attribution": "Lheretier"
+	},
+	{
+		"Commentary ID": "Lhe2045",
+		"Source": "Gardano, Il primo libro di madrigali d'Archadelt (1543)",
+		"RISM link": "https://rism.online/sources/993104369",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Leretier"
+	},
+	{
+		"Commentary ID": "Lhe2045",
+		"Source": "Gardano, Il primo libro di madrigali d'Archadelt (1559)",
+		"RISM link": "https://rism.online/sources/990001312",
+		"Fols./pp./no.": "pp. 9–10",
+		"Attribution": "Lheretier"
+	},
+	{
+		"Commentary ID": "Lhe2045",
+		"Source": "Scotto, Elletione de motetti a tre voci libro primo (1549)",
+		"RISM link": "https://rism.online/sources/993104575",
+		"Fols./pp./no.": "p. 1"
+	},
+	{
+		"Commentary ID": "Lhe2045",
+		"Source": "Phalèse, Selectissimarum cantionum sacrarum (1569)",
+		"RISM link": "https://rism.online/sources/993120494",
+		"Fols./pp./no.": "pp. 4–5",
+		"Attribution": "L'heritier"
 	}
 ]
