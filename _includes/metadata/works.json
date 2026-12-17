@@ -4564,6 +4564,30 @@
 		"Note Count": "673"
 	},
 	{
+		"ID": "Fvr1003a",
+		"Composer": "Févin, Robert de",
+		"Title": "Missa La sol mi fa re",
+		"Subtitle": "Kyrie",
+		"Genre": "mass",
+		"Voices": "4",
+		"Original Voices": "4",
+		"Modern Editions": "Clinkscale_1993",
+		"First Source": "D-Mbs Mus. MS 7",
+		"DIAMM Source Link": "https://www.diamm.ac.uk/sources/2061/",
+		"RISM or CC Source Sigla": "MunBS 7",
+		"Pages, Folios, or Numbers": "fols. 77v–79r",
+		"Mensuration Signs in Earliest Source": "O; Cut-C; Cut-O",
+		"First Source Exact Date": "~1518",
+		"Source Date": "~1518",
+		"Unique Source": "yes",
+		"Texted": "no",
+		"Transcriber": "Max Blistain",
+		"Date Added": "2026-12-17",
+		"FILEBASE": "Fvr1003a-Missa-La_sol_mi_fa_re-Kyrie--Munich_7",
+		"Humdrum URL": "https://github.com/benory/1520s-project-scores/blob/main/humdrum/Fvr/Fvr1003a-Missa-La_sol_mi_fa_re-Kyrie--Munich_7.krn",
+		"Note Count": "607"
+	},
+	{
 		"ID": "Gom1002a",
 		"Composer": "Gombert, Nicolas",
 		"Title": "Missa Quam pulchra es",
@@ -7389,8 +7413,8 @@
 		"Texted": "no",
 		"Transcriber": "Simon Hensel",
 		"Date Added": "2026-12-16",
-		"FILEBASE": "Lhe2043-Ave_verum_corpus_natum",
-		"Humdrum URL": "https://github.com/benory/1520s-project-scores/blob/main/humdrum/Lhe/Lhe2043-Ave_verum_corpus_natum.krn",
+		"FILEBASE": "Lhe2043-Ave_verum_corpus_natum--Quartus_liber_mottetorum",
+		"Humdrum URL": "https://github.com/benory/1520s-project-scores/blob/main/humdrum/Lhe/Lhe2043-Ave_verum_corpus_natum--Quartus_liber_mottetorum.krn",
 		"Note Count": "739"
 	},
 	{

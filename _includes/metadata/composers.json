@@ -168,6 +168,17 @@
 		"Places Active": "France"
 	},
 	{
+		"ID": "Fvr",
+		"Composer": "Févin, Robert de",
+		"Short Name": "R. Févin",
+		"Composer RISM ID": "pe30102161",
+		"Composer DIAMM page": "https://www.diamm.ac.uk/people/631",
+		"Start of CYA": "ca. 1500",
+		"End of CYA": "ca. 1515",
+		"Flourished": "ca. 1500–ca. 1515",
+		"Places Active": "France"
+	},
+	{
 		"ID": "Gom",
 		"Composer": "Gombert, Nicolas",
 		"Short Name": "Gombert",

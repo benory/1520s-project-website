@@ -2081,7 +2081,9 @@
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2041-Senex_puerum_portabat.krn": "score-assets/Lhe2041.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2042-Si_bona_suscepimus.krn": "score-assets/Lhe2042.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2043-Ave_verum_corpus_natum.krn": "score-assets/Lhe2043.krn",
-    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2044-Repleatur_os_meum.krn": "score-assets/Lhe2044.krn"
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2044-Repleatur_os_meum.krn": "score-assets/Lhe2044.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003a-Missa-La_sol_mi_fa_re-Kyrie--Munich_7.krn": "score-assets/Fvr1003a.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2043-Ave_verum_corpus_natum--Quartus_liber_mottetorum.krn": "score-assets/Lhe2043.krn"
   },
   "pdfs": {
     "Any1001a-no_edit.pdf": "pdfs/Any/Any1001a-no_edit.pdf",
@@ -3631,7 +3633,9 @@
     "Lhe2043-no_edit.pdf": "pdfs/Lhe/Lhe2043-no_edit.pdf",
     "Lhe2043-edit.pdf": "pdfs/Lhe/Lhe2043-edit.pdf",
     "Lhe2044-no_edit.pdf": "pdfs/Lhe/Lhe2044-no_edit.pdf",
-    "Lhe2044-edit.pdf": "pdfs/Lhe/Lhe2044-edit.pdf"
+    "Lhe2044-edit.pdf": "pdfs/Lhe/Lhe2044-edit.pdf",
+    "Fvr1003a-no_edit.pdf": "pdfs/Fvr/Fvr1003a-no_edit.pdf",
+    "Fvr1003a-edit.pdf": "pdfs/Fvr/Fvr1003a-edit.pdf"
   },
   "blocked": [],
   "generatedPdfs": {
