@@ -14151,5 +14151,24 @@
       "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003b-prange-duration.svg"
     },
     "timemap": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003b-timemap.json"
+  },
+  "Fvr1003d": {
+    "audio": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003d.mp3",
+    "downloads": {
+      "Humdrum": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003d.krn",
+      "MEI": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003d.mei",
+      "MIDI": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003d.mid",
+      "MuseScore": "https://raw.githubusercontent.com/benory/1520s-project-scores/main/notation-files/Fvr/Fvr1003d-Missa-La_Sol_Mi_Fa_Re-Sanctus--Munich_7.mscz",
+      "MusicXML": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003d.musicxml",
+      "PDF": "https://assets.1520s-project.org/1520s/pdfs/Fvr/Fvr1003d-no_edit.pdf",
+      "PDF (editorial accidentals)": "https://assets.1520s-project.org/1520s/pdfs/Fvr/Fvr1003d-edit.pdf"
+    },
+    "plots": {
+      "activity-merged-notitle": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003d-activity-merged-notitle.png",
+      "activity-separate-notitle": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003d-activity-separate-notitle.png",
+      "prange-attack": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003d-prange-attack.svg",
+      "prange-duration": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003d-prange-duration.svg"
+    },
+    "timemap": "https://assets.1520s-project.org/1520s/score-assets/Fvr1003d-timemap.json"
   }
 }

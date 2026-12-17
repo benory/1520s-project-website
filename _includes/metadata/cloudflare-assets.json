@@ -2084,7 +2084,8 @@
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2044-Repleatur_os_meum.krn": "score-assets/Lhe2044.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003a-Missa-La_sol_mi_fa_re-Kyrie--Munich_7.krn": "score-assets/Fvr1003a.krn",
     "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Lhe/Lhe2043-Ave_verum_corpus_natum--Quartus_liber_mottetorum.krn": "score-assets/Lhe2043.krn",
-    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003b-Missa-La_sol_mi_fa_re-Gloria--Munich_7.krn": "score-assets/Fvr1003b.krn"
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003b-Missa-La_sol_mi_fa_re-Gloria--Munich_7.krn": "score-assets/Fvr1003b.krn",
+    "https://raw.githubusercontent.com/benory/1520s-project-scores/main/humdrum/Fvr/Fvr1003d-Missa-La_Sol_Mi_Fa_Re-Sanctus--Munich_7.krn": "score-assets/Fvr1003d.krn"
   },
   "pdfs": {
     "Any1001a-no_edit.pdf": "pdfs/Any/Any1001a-no_edit.pdf",
@@ -3640,7 +3641,9 @@
     "Fvr1003b-no_edit.pdf": "pdfs/Fvr/Fvr1003b-no_edit.pdf",
     "Fvr1003b-edit.pdf": "pdfs/Fvr/Fvr1003b-edit.pdf",
     "Fvr1003-no_edit.pdf": "pdfs/Fvr/Fvr1003-no_edit.pdf",
-    "Fvr1003-edit.pdf": "pdfs/Fvr/Fvr1003-edit.pdf"
+    "Fvr1003-edit.pdf": "pdfs/Fvr/Fvr1003-edit.pdf",
+    "Fvr1003d-no_edit.pdf": "pdfs/Fvr/Fvr1003d-no_edit.pdf",
+    "Fvr1003d-edit.pdf": "pdfs/Fvr/Fvr1003d-edit.pdf"
   },
   "blocked": [],
   "generatedPdfs": {
