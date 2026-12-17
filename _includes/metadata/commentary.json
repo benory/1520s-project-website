@@ -4395,5 +4395,28 @@
 		"RISM link": "https://rism.online/sources/993104256",
 		"Fols./pp./no.": "p. 37 [S]; p. 35 [A]; p. 44 [TI]; p. 45 [TII]; p. 37 [B]",
 		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2044",
+		"Source": "Hradec 37",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1831/",
+		"Fols./pp./no.": "fols. 1r–2r",
+		"Attribution": "Leritier"
+	},
+	{
+		"Commentary ID": "Lhe2044",
+		"Source": "Moderne, Quartus liber mottetorum ad quinque et sex voces (1539)",
+		"Earliest Source": "yes1",
+		"RISM link": "https://rism.online/sources/993104256",
+		"Fols./pp./no.": "fol. 36 [S]; fol. 34 [A]; fol. 42 [TI]; fol. 43 [TII]; fol. 36 [B]",
+		"Attribution": "Lheritier"
+	},
+	{
+		"Commentary ID": "Lhe2044",
+		"Source": "Gardano, Fior de mottetti tratti dalli mottetti del fiore, liber 2 (1539)",
+		"Earliest Source": "yes2",
+		"RISM link": "https://rism.online/sources/993104258",
+		"Fols./pp./no.": "p. 39",
+		"Attribution": "Leritier"
 	}
 ]

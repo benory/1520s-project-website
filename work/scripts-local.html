@@ -242,11 +242,11 @@ function getFirstSources(workinfo) {
 	let names = String(workinfo["First Source"] || "").split(";").map(value => value.trim());
 	let sources = names.map(name => ({"First Source": name}));
 	let fields = ["DIAMM Source Link", "RISM Source Link", "IIIF Source", "IIIF Manifest",
-		"RISM or CC Source Sigla", "Pages, Folios, or Numbers", "Mensuration Signs in Earliest Source"];
+		"RISM or CC Source Sigla", "Pages, Folios, or Numbers"];
 	for (let field of fields) {
 		let raw = workinfo[field];
 		if (Array.isArray(raw)) raw = raw.join(";");
-		let values = sources.length === 1 ? [String(raw || "").trim()] : String(raw || "").split(field === "Mensuration Signs in Earliest Source" ? "/" : ";").map(value => value.trim());
+		let values = sources.length === 1 ? [String(raw || "").trim()] : String(raw || "").split(";").map(value => value.trim());
 		if (raw && values.length !== sources.length) {
 			console.warn(`Source field count mismatch for ${workinfo.ID}: ${field}`);
 			// An incomplete list is ambiguous; never assign it to an arbitrary source.
@@ -589,6 +589,10 @@ function displayWorkInfo(id) {
 	let sourceoutput = "";
 	let commentary = getWorkCommentary(workinfo);
 	let firstSources = getFirstSources(workinfo);
+	let multipleSources = firstSources.filter(source => source["First Source"]).length > 1;
+	let sourceLabel = multipleSources
+		? "Earliest sources"
+		: uniquesource === "yes" ? "Unique source" : "First source";
 	firstSources.forEach((sourceInfo, index) => {
 		let earliest = commentary.earliest[index];
 		let source = sourceInfo["First Source"];
@@ -596,9 +600,8 @@ function displayWorkInfo(id) {
 		let diamm = sourceInfo["DIAMM Source Link"];
 		let rism = sourceInfo["RISM Source Link"];
 		let folios = sourceInfo["Pages, Folios, or Numbers"];
-		let type = firstSources.length > 1 ? "Earliest" : uniquesource === "yes" ? "Unique" : "First";
-		let number = firstSources.length > 1 ? ` ${index + 1}` : "";
-		sourceoutput += `<div class="work-item source-item"><b>${type} source${number}:</b><span class="source-value">${formatCommentarySource(source, diamm, rism, true)}`;
+		let heading = sourceoutput ? "" : `<b>${sourceLabel}:</b>`;
+		sourceoutput += `<div class="work-item source-item">${heading}<span class="source-value">${formatCommentarySource(source, diamm, rism, true)}`;
 		if (folios) sourceoutput += `, ${escapeCommentaryText(folios)}`;
 		if (earliest) sourceoutput += formatCommentaryDetails(earliest, workinfo) + formatCommentaryNotes(earliest);
 		sourceoutput += `</span></div>`;
@@ -615,17 +618,20 @@ function displayWorkInfo(id) {
 		dateoutput = `<div class="work-item"><b>${label}:</b> ${date}</div>`;
 	}
 
-	let mensurationOutput = "";
-	firstSources.forEach((sourceInfo, index) => {
-		let emensurations = sourceInfo["Mensuration Signs in Earliest Source"];
+	let mensurationGroups = "";
+	let mensurationLabel = multipleSources ? "Mensuration signs in earliest sources"
+		: uniquesource === "yes" ? "Mensuration sign in source" : "Mensuration signs in earliest source";
+	let rawMensurations = String(workinfo["Mensuration Signs in Earliest Source"] || "").trim();
+	let perSource = multipleSources && rawMensurations.includes("/");
+	let mensurations = perSource ? rawMensurations.split("/").map(value => value.trim()) : [rawMensurations];
+	if (perSource && mensurations.length !== firstSources.length) {
+		console.warn(`Source field count mismatch for ${workinfo.ID}: Mensuration Signs in Earliest Source`);
+		mensurations = [];
+	}
+	mensurations.forEach((emensurations, index) => {
 		if (emensurations) {
 			// Ensure emensurations is an array; if it's a string, split on semicolons:
-			let signs = Array.isArray(emensurations) ? emensurations : emensurations.split(";").map(sign => sign.trim());
-
-			let label = (uniquesource === "yes")
-			? "Mensuration sign in source"
-			: "Mensuration signs in earliest source";
-			if (firstSources.length > 1) label = `Mensuration signs in earliest source ${index + 1}`;
+			let signs = emensurations.split(";").map(sign => sign.trim());
 
 			let signImages = signs.map(sign => {
 				sign = String(sign).trim();
@@ -645,10 +651,15 @@ function displayWorkInfo(id) {
 			}).join("");
 
 
-			mensurationOutput += `<div class="work-item mensuration-item"><b>${label}:</b><span class="mensuration-signs">${signImages}</span></div>`;
+			let number = perSource ? `${index + 1}. ` : "";
+			mensurationGroups += `<div><span class="mensuration-signs">${number}${signImages}</span></div>`;
 		}
 
 	});
+
+	let mensurationOutput = mensurationGroups
+		? `<div class="work-item mensuration-item"><b>${mensurationLabel}:</b><div>${mensurationGroups}</div></div>`
+		: "";
 
 	let editionsource       = workinfo["Edition Source"];
 	let editionsourceURL    = workinfo["Edition Source URL"];
