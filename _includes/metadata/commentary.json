@@ -4476,5 +4476,25 @@
 		"RISM link": "https://rism.online/sources/993120494",
 		"Fols./pp./no.": "pp. 4–5",
 		"Attribution": "L'heritier"
+	},
+	{
+		"Commentary ID": "Fva1003",
+		"Source": "Brussels IV.922 (\"Occo Codex\")",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/831/",
+		"Fols./pp./no.": "fols. 133v–148r",
+		"Attribution": "Anthonius Divitis pie memorie"
+	},
+	{
+		"Commentary ID": "Fva1003",
+		"Source": "Toledo 23",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1183/",
+		"Fols./pp./no.": "fols. 271v–286r"
+	},
+	{
+		"Commentary ID": "Fva1003",
+		"Source": "Vienna 18832",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1989/",
+		"Fols./pp./no.": "fols. 79r–80v",
+		"Movements": "GT"
 	}
 ]
