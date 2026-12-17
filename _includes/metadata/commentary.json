@@ -4426,5 +4426,20 @@
 		"DIAMM link": "https://www.diamm.ac.uk/sources/2061/",
 		"Fols./pp./no.": "fols. 77v–89r",
 		"Attribution": "Robertus de Fevin pie memorie"
+	},
+	{
+		"Commentary ID": "Gsc2012",
+		"Source": "Attaingnant, Liber sextus XIII quinque ultimorum tonorum magnificat (1534)",
+		"Earliest Source": "yes",
+		"RISM link": "https://rism.online/sources/993104118",
+		"Fols./pp./no.": "fols. 10v–11r",
+		"Attribution": "M Gascongne"
+	},
+	{
+		"Commentary ID": "Gsc2012",
+		"Source": "Leiden 1442",
+		"DIAMM link": "https://www.diamm.ac.uk/sources/1862",
+		"Fols./pp./no.": "fols. 232v–237r",
+		"Attribution": "Gascongne"
 	}
 ]

@@ -883,13 +883,16 @@
 		"Publication Year": "1936"
 	},
 	{
-		"ID": "Smijers_1960",
+		"ID": "Smijers_1960a",
 		"Name of Volume": "Treize Livres de Motets parus chez Pierre Attaingnant en 1534 et 1535",
 		"Editor": "Albert Smijers",
 		"Series and Volume": "vol. 4",
 		"Location": "Monaco",
 		"Publisher": "Editions de l'Oiseau Lyre",
 		"Publication Year": "1960"
+	},
+	{
+		"ID": "Smijers_1960b"
 	},
 	{
 		"ID": "Smijers_1962",
